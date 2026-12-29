@@ -12,9 +12,9 @@ Practical AI skills for marketers | 营销人的 AI 工具箱
 
 ## Skill 目录
 
-### Social & Meta Comment Moderation (`social-meta-comment-moderation`)
+### Social & Meta Comment Moderation（社媒 / Meta 控评与回复）
 
 - **文档**：[social-meta-comment-moderation/SKILL.md](social-meta-comment-moderation/SKILL.md)
-- **做什么**：面向 Facebook、Instagram（Meta Business Suite）及其他社媒平台，按统一规则清理违规评论、处理边界情况、对重复作恶账号执行拉黑，并起草需人工确认的官方回复。
-- **使用前需配置**：品牌 / 账号名称、各平台评论收件箱入口、默认巡检范围（最近 7 天）、可选的重点固定帖 URL、可选的已授权产品事实清单，以及默认汇报语言。
-- **输出内容**：命中删除标准的评论清理结果、拉黑情况说明、暂留与未覆盖范围汇报，以及供人工审核的自然语言官方回复草稿（默认只起草、不代发）。
+- **解决痛点**：出海社媒和投流帖常被垃圾广告、宗教/政治刷屏、隐晦咒骂淹没，人工删不过来又怕误删客户提问；AI 回复又容易太像客服或乱编卖点。
+- **核心能力**：内置 6 类实战删评边界与防误删规则（适配 Meta Business Suite 巡检），支持多语种去 AI 感回复起草（附中文译文、先审后发）。
+- **使用前配置**：替换 `SKILL.md` 中的品牌名、FB/IG 评论收件箱链接、巡检范围及已授权产品信息即可。
