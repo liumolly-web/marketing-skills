@@ -1,10 +1,10 @@
 ---
 name: social-meta-comment-moderation
 description: >-
-  Universal social media & Meta Business Suite (Facebook / Instagram) comment
-  moderation and reply-drafting skill. Use when cleaning bad comments under
-  structured deletion criteria, handling edge cases, blocking repeat trolls, or
-  drafting natural official replies for human review.
+  Moderate Facebook & Instagram comments in Meta Business Suite: auto-delete
+  spam, trolls, hate speech, and political/religious noise (text, GIFs, flag
+  combos) without hurting real leads, and draft human-like multilingual replies
+  for approval. 适用于出海社媒/投流账号的 Meta（FB/IG）恶评删评与去 AI 感回复。
 ---
 
 # Social & Meta Comment Moderation (通用社媒 / Meta 评论清理与回复指南)
