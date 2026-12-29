@@ -1,11 +1,16 @@
 ---
 name: kol-clip-edit
-description: 收到达人/KOL 竖屏视频，或用户说老规矩、剪一下切片，或之后只发来新视频、要求加片尾 CTA 时，按固定的 KOL 切片规则剪辑。
+description: >-
+  Edit vertical KOL, influencer, and UGC videos into punchy 25-33s short-form
+  clips for Reels, TikTok, Shorts, and paid social ads: hook-first reordering,
+  frame-accurate voiceover and burned-in caption alignment, light royalty-free
+  SFX under original audio, stripping old promos, and lossless custom CTA
+  stitching. 适用于 KOL / 达人 / UGC 竖屏短视频切片与投流二剪（Reels / TikTok / Shorts / 小红书）：钩子前置、按帧对齐字幕防闪帧、原声叠加轻量无版权音效、去旧促销并无损拼接片尾 CTA。
 ---
 
-# KOL 切片剪辑
+# KOL & UGC Short-Form Clip Editing（KOL / 达人短视频切片与投流二剪指南）
 
-收到达人 / KOL 竖屏视频，或用户说「老规矩」「剪一下切片」，或在已经按本规则剪过之后只发来一条新视频时，按下面的标准剪成短切片。用户当次的明确要求优先于这些默认规则。
+适用于将合作达人 / KOL / UGC 竖屏长视频精剪为 25–33 秒高完播率短切片（适配 Instagram Reels、TikTok、YouTube Shorts、小红书及信息流投流素材），支持保留原声叠加轻量无版权音效，以及自定义片尾 CTA 无损拼接。用户当次的明确要求优先于以下默认规则。
 
 ## 接到素材之后
 
