@@ -1,0 +1,35 @@
+# Copy this file to config.yaml in the skill directory or workspace.
+# Do not edit SKILL.md for brand, inbox, or policy settings.
+
+brand_name: "<Your Brand>"
+
+inboxes:
+  facebook_comments_url: "<Business Suite → Inbox → Facebook comments URL>"
+  instagram_comments_url: "<Business Suite → Inbox → Instagram comments URL>"
+  # optional_other_platform_url: "<Optional URL>"
+
+# High-spend ad posts (including Dark Posts) and long-running organic posts.
+# Register direct URLs so inspection does not rely only on Inbox → Comments.
+pinned_posts: []
+
+scan_window_days: 7
+report_language: "zh-CN"
+
+# strict_ad_ops: paid-traffic / ad-account default (aggressive on Categories 3 and 6)
+# balanced_community: consumer / regional community default (keep friendly greetings
+# and standalone short negatives unless they also hit another deletion category)
+policy_profile: "strict_ad_ops"   # strict_ad_ops | balanced_community
+
+policy_overrides:
+  # Category 6: friendly religious greetings such as "Jesus is King" / "God bless"
+  delete_friendly_religious_greetings: true
+  # Category 3: standalone short negatives such as "No" / "No no"
+  delete_standalone_short_negatives: true
+  # Repeat-troll block: same verified account_id_or_url with action "deleted"
+  # across this many distinct run_ids (independent inspection runs)
+  repeat_troll_block_threshold: 2
+  # First-time setup: keep true for 1–2 inspection passes, then set false
+  dry_run_mode: true
+
+authorized_product_facts:
+  - "仅列出允许对外承诺的价格、权益与功能"
