@@ -1,4 +1,9 @@
-# Copy this file to config.yaml in the skill directory or workspace.
+# Copy this file to ./meta-moderation/config.yaml in the workspace data directory
+# (or point META_MODERATION_CONFIG at that file). Do NOT store real config.yaml
+# or moderation-ledger.jsonl inside the Skill install directory
+# (~/.agents/skills/social-meta-comment-moderation/), so upgrades/reinstalls
+# never lose history or leak private inbox URLs and customer excerpts.
+# Add config.yaml and moderation-ledger.jsonl to .gitignore; never commit them.
 # Do not edit SKILL.md for brand, inbox, or policy settings.
 
 brand_name: "<Your Brand>"
@@ -30,6 +35,16 @@ policy_overrides:
   repeat_troll_block_threshold: 2
   # First-time setup: keep true for 1–2 inspection passes, then set false
   dry_run_mode: true
+
+# Accounts that must never be deleted or blocked (KOLs, staff, official alts).
+# Match display name or stable account_id_or_url.
+allowlist_accounts: []
+
+# Extra brand-specific phrases that should be treated as delete hints.
+custom_delete_hints: []
+
+# Extra brand-specific phrases that should be kept (product names, campaign tags).
+custom_keep_hints: []
 
 authorized_product_facts:
   - "仅列出允许对外承诺的价格、权益与功能"
