@@ -1,0 +1,10 @@
+# Private moderation data — never commit real config or ledgers
+config.yaml
+**/config.yaml
+moderation-ledger.jsonl
+**/moderation-ledger.jsonl
+meta-moderation/
+
+# Python
+__pycache__/
+*.pyc

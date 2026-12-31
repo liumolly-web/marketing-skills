@@ -1,8 +1,8 @@
 # Meta Business Suite 巡检操作要点
 
-配合 `SKILL.md` 使用。规则判定仍以 `SKILL.md` 为准；本页只覆盖 Meta Business Suite 前端里容易漏检、误点或虚报覆盖范围的实操陷阱。
+配合 [`SKILL.md`](../SKILL.md) 使用。规则判定仍以 `SKILL.md` 为准；本页只覆盖 Meta Business Suite 前端里容易漏检、误点或虚报覆盖范围的实操陷阱。
 
-巡检前先读取 `config.yaml`（或工作区同名文件）中的收件箱 URL、`pinned_posts`、`scan_window_days` 与 `policy_overrides.dry_run_mode`。
+巡检前先读取工作区数据目录中的 `config.yaml`（优先 `$META_MODERATION_CONFIG` 或 `./meta-moderation/config.yaml`）里的收件箱 URL、`pinned_posts`、`scan_window_days` 与 `policy_overrides.dry_run_mode`。不要把真实配置或台账放进 Skill 安装目录。
 
 ---
 
@@ -53,9 +53,28 @@
 
 ---
 
+## 5. 风控、验证码与界面异常退避
+
+Meta Business Suite 网页端可能突然弹出验证、限流或改版。出现下列任一情况时，**立即中止本轮剩余删除**，严禁循环重试，以免触发账号封禁：
+
+- CAPTCHA / 人机验证弹窗
+- 二次验证（2FA）或重新登录挑战
+- `Action Blocked` / 操作限流提示
+- **连续两次**删除失败（点击后评论仍在，或菜单无法完成删除）
+- 评论菜单、按钮或页面布局明显改版，导致无法稳定定位目标
+
+中止后：已核实消失的删除照常汇报；未完成的帖子、剩余拟删条目与触发原因一律写入「未覆盖范围」，不得声称本轮已清理完成。等待人工处理验证或确认界面后再开新的巡检，不要在同一轮里反复刷新硬闯。
+
+本 Skill 面向浏览器后台巡检，适合中小规模日常清评。
+高频大盘账号若需要稳定、可审计的批量处理，应评估官方 Meta Graph API 与评论 Webhook，而不是加大浏览器连点频率。
+接口方案需单独授权与合规评估，本 Skill 不代替 Graph API 接入。
+
+---
+
 ## 巡检结束时自检
 
 - [ ] 每帖已从 `Most relevant / 最相关` 切到 `All comments / 全部评论` 或 `Newest / 最新`
 - [ ] `pinned_posts` 与高消耗 Dark Posts 已单独打开，或已写入未覆盖范围
 - [ ] 展开未超过预算；超预算内容已如实汇报
 - [ ] 每条删除均在列表刷新后核实消失（Dry-Run 则未执行真实删除）
+- [ ] 未在 CAPTCHA、2FA、Action Blocked、连续删除失败或界面改版后继续重试
